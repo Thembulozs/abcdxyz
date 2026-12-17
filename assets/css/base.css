@@ -57,7 +57,7 @@
 }
 
 *, *::before, *::after { box-sizing: border-box; }
-html { -webkit-text-size-adjust: 100%; background: var(--desk); }
+html { -webkit-text-size-adjust: 100%; background: var(--desk); overflow-x: clip; }
 html.is-locked, html.is-locked body { overflow: hidden; }
 body {
   margin: 0;
@@ -69,6 +69,7 @@ body {
   /* the desk the diary lies on */
   background: var(--desk) url("../img/desk/wood.jpg") center / 1600px auto repeat fixed;
   overflow-x: hidden;
+  overflow-x: clip; /* clip, unlike hidden, keeps position: sticky working; also stops sideways drift on iPhone */
   -webkit-font-smoothing: antialiased;
 }
 body::before { /* warm desk-lamp light */

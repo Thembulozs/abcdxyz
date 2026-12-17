@@ -58,7 +58,7 @@
       U.sticker("letters-5", "right:-9%;bottom:-16%;width:min(180px,28vw)", { depth: -.12, live: true }) +
       U.sticker("cassette", "left:-10%;top:-12%;width:min(150px,24vw)", { depth: .18, live: true }) +
       "</div>" +
-      '<p class="foot__sign">' + esc(S.group.diaryTitle) + " · " + esc(S.group.since) + "</p>";
+      '<p class="foot__sign">' + esc(S.group.diaryTitle) + " - " + esc(S.group.since) + "</p>";
     document.body.appendChild(foot);
 
     var turn = document.createElement("div");
@@ -187,7 +187,7 @@
       "</div>" +
       '<div class="prof__info">' +
       '<div class="idcard" data-reveal="paper" data-rot="-.8">' + U.tape(4, "--w:130px;--r:4deg;right:30px;top:-16px") +
-      '<span class="t-label">Trang cá nhân · No. ' + String(i + 1).padStart(2, "0") + "</span>" +
+      '<span class="t-label">Trang cá nhân - No. ' + String(i + 1).padStart(2, "0") + "</span>" +
       '<h1 class="t-h1" data-reveal="title">' + esc(name) + "</h1>" +
       '<dl class="fields" data-reveal="stagger">' +
       field("Tên", filled(m.name) ? m.name : "") + field("Tuổi", m.age) + field("Ngày sinh", m.birthday) + field("Vai trò", m.role, true) +

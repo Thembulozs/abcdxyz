@@ -82,8 +82,9 @@
   .menu-btn span { display: block; width: 18px; height: 2px; background: var(--ink); box-shadow: 0 5px 0 var(--ink); margin-top: -5px; }
   .tabs {
     position: fixed; right: 12px; top: 64px; flex-direction: column; gap: 8px; padding: 0;
-    pointer-events: none;
+    pointer-events: none; visibility: hidden; transition: visibility 0s .6s;
   }
+  .is-menu .tabs { visibility: visible; transition-delay: 0s; }
   .tab { transform: translateX(120%); min-width: 170px; text-align: left; padding: 14px 20px 12px; border-radius: 6px 0 0 6px; transition: transform .5s var(--ease-paper); }
   .tab:hover, .tab[aria-current="page"] { transform: translateX(120%); }
   .tab:nth-child(2) { transition-delay: .04s; } .tab:nth-child(3) { transition-delay: .08s; } .tab:nth-child(4) { transition-delay: .12s; }
