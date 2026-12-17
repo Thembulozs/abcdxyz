@@ -24,7 +24,7 @@
       '<div class="nb__straps" aria-hidden="true"><i></i><i></i></div><div class="nb__hook" aria-hidden="true"></div>' +
       '<article class="nb__card" aria-label="Thẻ tên của ' + U.esc(name) + '">' +
       '<span class="nb__slot" aria-hidden="true"></span>' +
-      '<button class="nb__close" type="button" aria-label="Ẩn thẻ">×</button>' +
+      '<button class="nb__close" type="button" aria-label="Ẩn thẻ"><i></i></button>' +
       '<div class="nb__head"><b>' + U.esc(S.group.diaryTitle) + "</b><span>No. " + String(i + 1).padStart(2, "0") + "</span></div>" +
       '<div class="nb__body">' +
       '<div class="nb__photo"><img src="' + U.esc(src) + '" alt="Ảnh ' + U.esc(name) + '"><span>Dán ảnh</span></div>' +

@@ -82,6 +82,8 @@
   background: transparent; color: var(--ink-3); font-family: var(--display); font-size: 1rem; display: grid; place-items: center;
 }
 .nb__close:hover { color: var(--terracotta); background: rgba(90, 58, 36, .08); }
+.nb__close i, .nb__close i::after { position: absolute; left: 50%; top: 50%; width: 13px; height: 1.6px; margin: -.8px 0 0 -6.5px; background: currentColor; border-radius: 1px; transform: rotate(45deg); }
+.nb__close i::after { content: ""; left: 0; top: 0; margin: 0; transform: rotate(90deg); }
 
 /* docked state: hangs from the top-right corner while reading */
 .nb.is-docked { left: auto; right: clamp(10px, 3vw, 46px); top: 70px; width: 250px; }
